@@ -1,4 +1,5 @@
-En Bogotá, se roban un vehículo cada cuatro horas
+**En Bogotá, se roban un vehículo cada cuatro horas**
+
 En Bogotá los ladrones se llevan siete carros al día. Si bien las autoridades destacan una reducción del 21 % en la comisión de este delito, los ladrones siguen al acecho. Con base en datos estadísticos de la Policía, entre enero y septiembre de 2017 se registraron en la ciudad 1.845 casos.
 
 Al analizar las cifras, se observa que se trata de un delito de oportunidad: en el 70 % de los casos los delincuentes utilizan llaves maestras o vulneran las guardas de los vehículos, sobre todo de aquellos que permanecen estacionados en vías públicas: en bahías, frente a conjuntos o residencias, en donde se registraron 1.668 denuncias. Los parqueaderos son el segundo lugar en donde más roban carros: allí se registraron 82 casos. (Bogotá, azotada por el robo de vehículos)
